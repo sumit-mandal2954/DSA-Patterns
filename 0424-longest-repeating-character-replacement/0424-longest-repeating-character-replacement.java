@@ -16,14 +16,17 @@ class Solution {
                 map.put(s.charAt(r), 1);
             }
             maxfre = Math.max(maxfre, map.get(s.charAt(r)));
-            count = (r - l + 1)-maxfre ;
+            count = (r - l + 1) - maxfre;
             while (count > k) {
                 map.put(s.charAt(l), map.get(s.charAt(l)) - 1);
+                for (var key : map.keySet()) {
+                    maxfre = Math.max(maxfre, map.get(key));
+                }
                 if (map.get(s.charAt(l)) == 0) {
                     map.remove(s.charAt(l));
                 }
                 l++;
-                 count = (r - l + 1)-maxfre ;
+                count = (r - l + 1) - maxfre;
             }
 
             ans = Math.max(ans, r - l + 1);
