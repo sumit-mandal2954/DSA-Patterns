@@ -1,6 +1,6 @@
 class Solution {
     public int MaxSum(int i, int k, int[] arr,int dp[]) {
-        if (i == arr.length)
+        if (i>arr.length-1)
             return 0;
       if(dp[i]!=-1)return dp[i];
         int len = 0;
