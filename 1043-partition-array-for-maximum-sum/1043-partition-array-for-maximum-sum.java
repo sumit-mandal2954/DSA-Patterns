@@ -2,9 +2,6 @@ class Solution {
     public int MaxSum(int i, int k, int[] arr,int dp[]) {
         if (i == arr.length)
             return 0;
-
-
-
       if(dp[i]!=-1)return dp[i];
         int len = 0;
         int max = Integer.MIN_VALUE;
