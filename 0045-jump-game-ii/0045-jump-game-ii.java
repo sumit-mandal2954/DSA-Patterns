@@ -5,6 +5,9 @@ class Solution {
         if (idx >= arr.length - 1)
             return 0;
 
+        if (arr[idx] == 0)
+            return Integer.MAX_VALUE;
+            
         if (dp[idx] != -1)
             return dp[idx];
 
