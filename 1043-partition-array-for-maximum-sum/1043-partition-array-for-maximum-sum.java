@@ -9,8 +9,8 @@ class Solution {
         for (int j = i; j < Math.min(arr.length, i + k); j++) {
             len++;
             max = Math.max(max, arr[j]);
-            int sum = (len * max) + MaxSum(j+1,k,arr,dp);
-            MaxAns = Math.max(sum, MaxAns);
+            int sum = (len * max);
+            MaxAns = Math.max(MaxAns, sum+ MaxSum(j+1,k,arr,dp));
         }
         return dp[i]= MaxAns;
     }
